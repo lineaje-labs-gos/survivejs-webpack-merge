@@ -2,7 +2,7 @@
   "name": "webpack-merge",
   "description": "Variant of merge that's useful for webpack configuration",
   "author": "Juho Vepsalainen <bebraw@gmail.com>",
-  "version": "4.2.2-lineaje-01",
+  "version": "7.2.3-lineaje-01",
   "scripts": {
     "build": "babel src -d lib",
     "watch": "npm-watch",
@@ -76,5 +76,11 @@
         "tests/**/*.js"
       ]
     }
+  },
+  "overrides": {
+    "minimatch": ">=9.0.9"
+  },
+  "resolutions": {
+    "minimatch": ">=9.0.9"
   }
 }
