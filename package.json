@@ -2,7 +2,7 @@
   "name": "webpack-merge",
   "description": "Variant of merge that's useful for webpack configuration",
   "author": "Juho Vepsalainen <bebraw@gmail.com>",
-  "version": "4.2.2",
+  "version": "4.2.2-lineaje-01",
   "scripts": {
     "build": "babel src -d lib",
     "watch": "npm-watch",
@@ -36,7 +36,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/survivejs/webpack-merge.git"
+    "url": "https://github.com/lineaje-labs-gos/survivejs-webpack-merge"
   },
   "homepage": "https://github.com/survivejs/webpack-merge",
   "bugs": {
@@ -47,6 +47,12 @@
     "merge"
   ],
   "license": "MIT",
+  "contributors": [
+    {
+      "name": "Lineaje DepFixer",
+      "email": "221268890+Lineaje-DepFixer@users.noreply.github.com"
+    }
+  ],
   "pre-push": [
     "test:lint",
     "build",
